@@ -1,0 +1,4 @@
+name: BlockNameDisplayPlugin
+version: '1.0-SNAPSHOT'
+main: org.hansane.blockNameDisplayPlugin.BlockNameDisplayPlugin
+api-version: '1.21'
